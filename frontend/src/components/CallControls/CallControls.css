@@ -1,0 +1,99 @@
+.call-controls {
+  background: #1e293b;
+  border-radius: 16px;
+  padding: 20px;
+  color: white;
+}
+
+.call-info-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.call-remote {
+  display: flex;
+  flex-direction: column;
+}
+
+.call-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.call-number {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.call-status {
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.call-status--active {
+  background: #22c55e33;
+  color: #22c55e;
+}
+
+.call-status--ringing {
+  background: #f59e0b33;
+  color: #f59e0b;
+  animation: pulse 1.5s infinite;
+}
+
+.call-status--held {
+  background: #3b82f633;
+  color: #3b82f6;
+}
+
+.call-status--connecting {
+  background: #8b5cf633;
+  color: #8b5cf6;
+}
+
+.call-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.control-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #334155;
+  color: white;
+  transition: all 0.15s ease;
+}
+
+.control-btn:hover {
+  background: #475569;
+}
+
+.control-btn--active {
+  background: #3b82f6;
+}
+
+.control-btn--hangup {
+  background: #ef4444;
+}
+
+.control-btn--hangup:hover {
+  background: #dc2626;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
